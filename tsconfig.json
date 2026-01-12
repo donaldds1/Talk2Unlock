@@ -1,0 +1,3 @@
+{
+  "extends": "@Talk2unclock/config/tsconfig.base.json",
+}
